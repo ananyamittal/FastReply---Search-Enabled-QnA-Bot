@@ -18,7 +18,7 @@ using the Google Serper API to answer questions.
    - `SERPER_API_KEY` from serper.dev
 3. Run the app:
    ```
-   streamlit run app.py
+   streamlit run 3_qna_bot_with_groq.py
    ```
 
 ## What I learned
